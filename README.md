@@ -158,7 +158,7 @@ Requisito: **JDK 8 ou superior**. O código não usa coleções dinâmicas nem b
 
 ```bash
 cd "E:\Programas Intelij\TF"
-javac -encoding UTF-8 -d out src\*.java
+javac -encoding UTF-8 -d out codigo\*.java
 java -cp out Main
 ```
 
@@ -166,7 +166,7 @@ java -cp out Main
 
 ```bash
 cd caminho/do/projeto
-javac -encoding UTF-8 -d out src/*.java
+javac -encoding UTF-8 -d out codigo/*.java
 java -cp out Main
 ```
 
@@ -271,7 +271,7 @@ TF/
 Para rodar os testes:
 
 ```bash
-javac -encoding UTF-8 -d out src/*.java test/SistemaEstoqueTest.java
+javac -encoding UTF-8 -d out codigo/*.java test/SistemaEstoqueTest.java
 java -cp out SistemaEstoqueTest
 ```
 
