@@ -2,7 +2,7 @@
 
 Trabalho Final da disciplina **Fundamentos de Programação em Java**.
 
-> **Pendente (antes da entrega):** a matrícula do José Lucas (item a), marcada com `[PREENCHER]`, e os detalhes do uso de IA (item e), que o grupo vai completar.
+> **Pendente (antes da entrega):** os detalhes do uso de IA (item e), que o grupo vai completar.
 
 ---
 
@@ -11,7 +11,7 @@ Trabalho Final da disciplina **Fundamentos de Programação em Java**.
 | Nome | Matrícula |
 |------|-----------|
 | João vitor martins | 26103552 |
-| José Lucas | [PREENCHER] |
+| José Lucas | 26103574 |
 
 ---
 
@@ -135,7 +135,7 @@ Vetores e matriz no `SistemaEstoque`:
 
 ## d) Fontes de consulta
 
-- Proposta do trabalho final: `Proposta_TF.pdf` (na pasta do projeto).
+- Proposta do trabalho final: `Proposta_TF (2).pdf` (na pasta do projeto).
 - **Vídeo:** *Java Full Course for free*, canal Bro Code (YouTube), com cerca de 12 horas de duração. Foi o guia principal da linguagem. Link: https://www.youtube.com/watch?v=xTtL8E4LzTQ
 - **Resumo em português do vídeo:** feito com IA a partir da transcrição completa do curso, organizado em 71 capítulos. Está em `video-resumo/resumo_java_bro_code_completo_pt.pdf`. Ele serviu de material de estudo e de revisão, e o grupo conferiu os conceitos no próprio vídeo.
 - **Documentação oficial da linguagem Java, Oracle:** https://docs.oracle.com/en/java/
