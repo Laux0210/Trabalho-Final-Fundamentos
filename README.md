@@ -2,8 +2,6 @@
 
 Trabalho Final da disciplina **Fundamentos de Programação em Java**.
 
-> **Pendente (antes da entrega):** os detalhes do uso de IA (item e), que o grupo vai completar.
-
 ---
 
 ## a) Autores
@@ -144,9 +142,7 @@ Vetores e matriz no `SistemaEstoque`:
 
 ## e) Uso de IA
 
-O grupo usou o Claude (Anthropic) como apoio durante o trabalho, principalmente na revisão do código, nas validações, nos testes, na documentação e no diagrama de classes.
-
-> **A completar pelo grupo:** os prompts usados, como o grupo verificou o código e o que foi aceito, alterado ou descartado.
+Uso de IA: o grupo utilizou o Claude, da Anthropic, como ferramenta de apoio ao longo de todo o projeto. No código, ele foi usado para depurar erros, escrever e executar testes automatizados, identificar falhas de validação e sugerir correções, que o grupo analisou antes de aplicar. Na modelagem, ajudou a conferir os diagramas de classes e seus relacionamentos contra a proposta do trabalho. Nas demais etapas, auxiliou na escrita do README e na organização do repositório no GitHub, na criação do roteiro, das gravações e da edição do vídeo de demonstração, na atualização da proposta e na preparação do material de apresentação e de entrevista.
 
 ---
 
